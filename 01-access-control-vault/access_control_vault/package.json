@@ -1,0 +1,22 @@
+{
+  "type": "module",
+  "license": "ISC",
+  "scripts": {
+    "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
+    "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
+    "test:safe": "ANCHOR_WALLET=~/.config/solana/id.json npx mocha tests/access_control_vault.js --timeout 60000",
+    "test:vulnerabilities": "ANCHOR_WALLET=~/.config/solana/id.json npx mocha tests/vault_vulnerabilities.js --timeout 60000",
+    "test:all": "npm run test:safe && npm run test:vulnerabilities",
+    "fuzz": "cd trident-tests && trident fuzz run fuzz_0",
+    "clean": "./clean.sh",
+    "syncids": "./sync-program-ids.sh"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1"
+  },
+  "devDependencies": {
+    "chai": "^4.3.4",
+    "mocha": "^9.0.3",
+    "prettier": "^2.6.2"
+  }
+}

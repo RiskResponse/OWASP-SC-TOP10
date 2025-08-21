@@ -1,0 +1,25 @@
+# Anchor
+.anchor
+target
+**/*.rs.bk
+
+# Node.js
+node_modules
+.yarn
+yarn-error.log
+npm-debug.log*
+
+# Solana
+test-ledger
+.config
+
+# OS
+.DS_Store
+.vscode
+.idea
+
+# Logs
+*.log
+
+# Trident
+trident-tests/target

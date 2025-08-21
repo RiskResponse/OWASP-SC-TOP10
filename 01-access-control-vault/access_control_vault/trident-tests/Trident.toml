@@ -1,0 +1,12 @@
+[fuzz.metrics]
+enabled = true
+
+
+[[fuzz.programs]]
+address = "4jjznnFvfQy2TJTCh5aorZH9DcpVcUrRNj4V6vFCoGZG"
+program = "../target/deploy/access_control_vault.so"
+
+[[fuzz.programs]]
+address = "4jjznnFvfQy2TJTCh5aorZH9DcpVcUrRNj4V6vFCoGZG"
+program = "../target/deploy/vault_unsafe.so"
+ 

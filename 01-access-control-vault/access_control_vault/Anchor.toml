@@ -1,0 +1,21 @@
+[workspace]
+members = [
+"programs/vault_safe",
+"programs/vault_unsafe"
+]
+
+[programs.localnet]
+vault_safe = "3NCg22pApeWqLQBHrEeQa1JNiQ8HVXuh99LytfeJYyZa"
+vault_unsafe = "4jjznnFvfQy2TJTCh5aorZH9DcpVcUrRNj4V6vFCoGZG"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "http://127.0.0.1:8899"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "anchor test"
+
+
